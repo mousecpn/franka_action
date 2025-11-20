@@ -1,0 +1,12 @@
+# goal
+geometry_msgs/PoseStamped target_pose
+
+---
+# result
+bool success
+string message
+
+
+---
+# feedback
+geometry_msgs/Pose current_pose

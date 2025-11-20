@@ -1,0 +1,13 @@
+# JointTrajAction.action
+# Goal: provide a full joint trajectory to execute
+trajectory_msgs/JointTrajectory trajectory
+
+---
+# Result: success state and optional message
+bool success
+string message
+
+---
+# Feedback: current progress through the trajectory
+int32 current_point
+float32 fraction_completed
